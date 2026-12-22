@@ -1,0 +1,25 @@
+{
+  "titulo": "Cuenta de cobro",
+  "subtitulo": "Reembolso de compras para un evento",
+  "para": "Alojamiento de ejemplo",
+  "de": "Persona de ejemplo · The Gud Living",
+  "fecha": "1 de enero de 2027",
+  "concepto": "Compras para un evento, pagadas con dinero propio.",
+  "etiqueta_total": "Valor a reembolsar",
+  "valor_en_letras": "Son ciento veinte mil pesos colombianos (COP), IVA incluido.",
+  "items": [
+    {"fecha": "01/01/2027", "proveedor": "Tienda A", "producto": "Ancheta grande", "cantidad": 1, "valor_unitario": 80000},
+    {"fecha": "01/01/2027", "proveedor": "Tienda B", "producto": "Bolsas de regalo", "cantidad": 2, "valor_unitario": 20000}
+  ],
+  "soportes_por_proveedor": {"Tienda A": "Factura electrónica 0000", "Tienda B": "Sin soporte"},
+  "titulo_entregas": "Entregas",
+  "entregas": [
+    {"persona": "Persona 1", "rol": "Equipo", "que_recibio": "Ancheta grande", "valor": 80000}
+  ],
+  "nota_entregas": "Nota opcional sobre las entregas.",
+  "forma_de_pago": "Transferencia a la cuenta que indique la persona.",
+  "firmas": ["Quien cobra", "Recibido y aprobado"],
+  "anexo": [],
+  "logo": "marca/logo_oscuro.png",
+  "pie_pagina": "The Gud Living · Cuenta de cobro"
+}

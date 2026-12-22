@@ -1,0 +1,16 @@
+# Datos reales: nunca se suben (repositorio público)
+datos/
+salida/
+marca/
+config*.json
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.png
+.env
+__pycache__/

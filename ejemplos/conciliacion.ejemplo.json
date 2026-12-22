@@ -1,0 +1,19 @@
+{
+  "titulo": "Conciliación de compras",
+  "subtitulo": "Compras del 1 al 7 de enero de 2027",
+  "para": "Propietario de ejemplo",
+  "preparado_por": "Persona de ejemplo, The Gud Living",
+  "fecha": "8 de enero de 2027",
+  "intro": "Este documento reúne el dinero recibido para las compras, lo que se pagó, los pagos directos a proveedores, el inventario de lo comprado y los soportes. Valores en pesos colombianos con IVA.",
+  "pagado_por_day": ["Day"],
+  "pagado_por_directo": ["Pago directo"],
+  "cuenta_entre_alojamientos": {"deudor": "Alojamiento B", "acreedor": "Alojamiento A"},
+  "categorias_no_inventario": ["Otro", "Viáticos", "Mantenimiento", "Gastos financieros"],
+  "nota_inventario": "No se incluyen en el inventario los abonos, los consumibles ni los gastos de transporte.",
+  "pendientes": ["Ejemplo de pendiente: falta el saldo de un mueble y su entrega."],
+  "anexo": [
+    {"seccion": "Compras", "imagenes": [{"ruta": "datos/soportes/factura1.jpg", "pie": "Tienda A · 1 ene · $ 80.000"}]}
+  ],
+  "logo": "marca/logo_oscuro.png",
+  "pie_pagina": "The Gud Living · Conciliación de compras"
+}
